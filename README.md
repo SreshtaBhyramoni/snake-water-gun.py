@@ -1,0 +1,1 @@
+A simple Python command-line game based on the classic Snake-Water-Gun concept. The player selects Snake, Water, or Gun, and the computer randomly chooses its option. The game then decides the winner based on predefined rules, providing a fun and quick play experience.
